@@ -30,7 +30,7 @@ The Settings screen is used to set the URL to the Inventory Management Api. This
 
 ### Home
 
-The Home screen provides 3 option buttons located across the top of the screen and defined below. Each option provides a way to to locate a product for recording inventory for the current [Inventory Record](#Inventory Records). The **Inventory Record** field is used to display and change the current [Inventory Record](#Inventory Records).
+The Home screen provides 3 option buttons located across the top of the screen and defined below. Each option provides a way to to locate a product for recording inventory for the current [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records). The **Inventory Record** field is used to display and change the current [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records).
 
 - ##### Scan UPC
 
@@ -44,7 +44,8 @@ The Home screen provides 3 option buttons located across the top of the screen a
 
   Manually type the UPC code from the product label. Selecting the **Enter UPC:** field will display the soft keyboard. 
 
-![InvMan-Home-EnterUPC](E:\Pictures\Personal\InventoryManagement\InvMan-Home-EnterUPC.png)
+![InvMan-Home-EnterUPC](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/570e0fd9-2769-42b2-bbcc-bfa5051d0eb7)
+
 
 
 
