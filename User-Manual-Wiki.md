@@ -14,7 +14,7 @@ An [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobil
 
 ###### Running Total
 
-As a beverage can exist in many physical locations (e.g. bar, kitchen, store room) it is important to understand that a running total is kept for each product for a given [Inventory Record](#Inventory Records).
+As a beverage can exist in many physical locations (e.g. bar, kitchen, store room) it is important to understand that a running total is kept for each product for a given [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records).
 
 Example: The selected Inventory Record is "Jun / 2023" for this entire example. The product being counted is Pepsi. The quantity at the bar is entered as 53. Then, at a later time the Pepsi in the store room is entered as 38. This 38 will be added to the 53 already counted at the bar and the total for Pepsi will now be 91. Additional quantities entered will be added to this running total. Since the physical location is not recorded it is important keep track of where a beverage has already been entered into the app.
 
