@@ -10,7 +10,7 @@ The following concepts are important to understand before reading or using this 
 
 ###### The Inventory Record
 
-An [Inventory Record](#Inventory Records) is a label used to group data by month and year. Anytime a quantity is entered it is associated with the currently selected Inventory Record. When entering a quantity it is important to confirm the Inventory Record is correct.
+An [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records) is a label used to group data by month and year. Anytime a quantity is entered it is associated with the currently selected Inventory Record. When entering a quantity it is important to confirm the Inventory Record is correct.
 
 ###### Running Total
 
