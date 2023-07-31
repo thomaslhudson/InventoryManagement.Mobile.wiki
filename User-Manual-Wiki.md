@@ -63,7 +63,7 @@ The Home screen provides 3 option buttons located across the top of the screen a
 
 This screen is displayed for a specific product and includes the following:
 
-- Currently selected [Inventory Record](#Inventory Records) (Month/Year). 
+- Currently selected [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records). 
 
   This field will appear with a light green background if this is the first quantity entered for the given Inventory Record for this product.
 
