@@ -198,7 +198,7 @@ Select "Add" in the upper right corner to create a new Group Name in the databas
 
 ### Reports
 
-The Group screen provides access to 2 custom reports.
+The Reports screen provides access to 2 custom reports.
 
 #### Group Totals by Record
 
