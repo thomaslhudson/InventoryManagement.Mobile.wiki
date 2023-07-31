@@ -51,11 +51,11 @@ The Home screen provides 3 option buttons located across the top of the screen a
 
 - ##### Select Product
 
-  Select the product from a list of all active products. Tap the product name to open the [Inventory Item Detail](#Inventory Item Detail) screen and to record a quantity.
+  Select the product from a list of all active products. Tap the product name to open the [Inventory Item](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-item-detail) screen and to record a quantity.
 
   The list can also be filtered by typing text (or any portion thereof) into the field to the right of the magnifying glass icon. The list is filtered as you type and will include only those products with a name containing the filter text. As an example and using the image below, typing "stills" will result in a list of only products with a name containing "stills" (3 products from the list in the image). Removing the filter text will restore the list to reflect all products. The filter is case-insensitive.
   
-  ![InvMan-Home-SelectProduct](E:\Pictures\Personal\InventoryManagement\InvMan-Home-SelectProduct.png)
+![InvMan-Home-SelectProduct](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/c39f763d-e53f-4840-84fa-7f35984d7bdf)
 
 
 
