@@ -116,7 +116,7 @@ Select the Add button to create a new Inventory Record. Select a Month. Select a
 
 ### Products
 
-The Products screen displays a list of products that exist in the database. It also contains an Add button in the top right corner for adding new products to the database (see [Add New Product](#Add New Product)). 
+The Products screen displays a list of products that exist in the database. It also contains an Add button in the top right corner for adding new products to the database (see [Add New Product](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#add-new-product)). 
 
 There are 3 filters that can be used individually or together to shorten the list and help find a product. The list is updated immediately based on all filters being used. 
 
