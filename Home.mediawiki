@@ -1,2 +1,1 @@
 Welcome to the InventoryManagement.Mobile wiki!
-[Inventory Management Mobile.md](https://github.com/thomaslhudson/InventoryManagement.Mobile/files/12221304/Inventory.Management.Mobile.md)
