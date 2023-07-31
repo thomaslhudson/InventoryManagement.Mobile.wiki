@@ -98,9 +98,7 @@ This screen is displayed for a specific product and includes the following:
   
   | First Quantity For June / 2023                               | Subsequent Quantity for June / 2023                          |
   | ------------------------------------------------------------ | ------------------------------------------------------------ |
-  |![InvMan-Home-ItemDetail-New](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/9ac5e4d3-6ac7-4960-adeb-e554cfd695a1) | 
-![InvMan-Home-ItemDetail-Subsequent](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/7535b8d4-9174-498e-b64e-6765e38de82d)
- |
+  |![InvMan-Home-ItemDetail-New](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/9ac5e4d3-6ac7-4960-adeb-e554cfd695a1) |![InvMan-Home-ItemDetail-Subsequent](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/7535b8d4-9174-498e-b64e-6765e38de82d) |
   
   
 
