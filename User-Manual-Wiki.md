@@ -67,7 +67,7 @@ This screen is displayed for a specific product and includes the following:
 
   This field will appear with a light green background if this is the first quantity entered for the given Inventory Record for this product.
 
-  This field will appear with a light blue background if an amount already exists for this product and the displayed Inventory Record (Month/Year). The  [Running Total](#Running Total) will be displayed in the History section at the bottom of this screen along with totals from past Inventory Records for the product.
+  This field will appear with a light blue background if an amount already exists for this product and the displayed Inventory Record (Month/Year). The  [Running Total](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#running-total) will be displayed in the History section at the bottom of this screen along with totals from past Inventory Records for the product.
 
 - Product Name field
 
@@ -77,11 +77,11 @@ This screen is displayed for a specific product and includes the following:
 
   This is where the current quantity of the product is entered. The quantity refers to the number of units (or fraction of a unit) at the current physical  location.
 
-  As the same product may exist in multiple physical locations (bar, store room, kitchen, etc.) any previously entered quantity will be displayed as a [Running Total](#Running Total) in the History section at the bottom of the screen.
+  As the same product may exist in multiple physical locations (bar, store room, kitchen, etc.) any previously entered quantity will be displayed as a [Running Total](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#running-total) in the History section at the bottom of the screen.
 
 - Save button
 
-  Selecting this button creates a new [Running Total](#Running Total) (or adds to an existing one) for the product and selected Inventory Record.
+  Selecting this button creates a new [Running Total](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#running-total) (or adds to an existing one) for the product and selected Inventory Record.
 
 - Edit Product button
 
