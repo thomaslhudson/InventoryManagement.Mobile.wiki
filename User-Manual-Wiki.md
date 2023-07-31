@@ -36,7 +36,7 @@ The Home screen provides 3 option buttons located across the top of the screen a
 
   Use the device's camera to scan the UPC code on the product label.
 
-  ![InvMan-Home-ScanUPC](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/1505eb8b-b368-42a8-8ed0-e8902a67bd96)
+![InvMan-Home-ScanUPC](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/1505eb8b-b368-42a8-8ed0-e8902a67bd96)
 
 
 
