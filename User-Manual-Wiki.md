@@ -142,7 +142,7 @@ This list can also be filtered by active status to include all products (active 
 
 | Filter By "Group Name" (Kitchen Wine)                        | Filter By "Group Name" AND "Inactive" Status                 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![InvMan-Menu-Products-Filtered-By-Group-Name](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-Products-Filtered-By-Group-Name.png) | ![InvMan-Menu-Products-Filtered-By-Inactive-Statuspng](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-Products-Filtered-By-Inactive-Statuspng.png) |
+|![InvMan-Menu-Products-Filtered-By-Group-Name](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/00e532f7-fed6-49d8-b960-04e3faa5c365)|![InvMan-Menu-Products-Filtered-By-Inactive-Statuspng](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/28e84be3-0898-4b27-b8ca-e3716f9a2f5f)|
 
 To "reset" the filters:
 
