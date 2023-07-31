@@ -155,7 +155,8 @@ To "reset" the filters:
 
 Select a product from the list to view or update the product details. The Save button will become available once a change is made. Make any necessary changes to any of the fields and select the Save button or the Cancel button to return to the [Products](#Products) list.
 
-![InvMan-ProductDetail](E:\Pictures\Personal\InventoryManagement\InvMan-ProductDetail.png)
+![InvMan-ProductDetail](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/8835892e-b10d-4222-93fc-e746ccb30509)
+
 
 #### Add New Product
 
@@ -185,7 +186,7 @@ Use this screen to add a new product to the database.
 
   Select the Save button to save a new product record to the database.
 
-  ![InvMan-ProductAdd](E:\Pictures\Personal\InventoryManagement\InvMan-ProductAdd.png)
+![InvMan-ProductAdd](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/e09434e2-4c3f-477f-818f-ef2a9fc5b904)
 
 ### Groups
 
