@@ -104,7 +104,7 @@ This screen is displayed for a specific product and includes the following:
 
 ### Inventory Records
 
-This screen provides a list of existing [Inventory Records](#The Inventory Record) and an Add button in the top right for corner for creating new Inventory Records (see [Add Inventory Record](#Add Inventory Record)).
+This screen provides a list of existing [Inventory Record](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#inventory-records) and an Add button in the top right for corner for creating new Inventory Records (see [Add Inventory Record](#Add Inventory Record)).
 
 ![InvMan-Menu-InventoryRecords](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-InventoryRecords.png)
 
