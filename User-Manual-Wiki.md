@@ -206,7 +206,4 @@ This report displays Group Totals by Inventory Record.
 
 Select this report and then select an Inventory Record.
 
-![InvMan-Reports-GroupTotalsByRecord](E:\Pictures\Personal\InventoryManagement\InvMan-Reports-GroupTotalsByRecord.png)
-
-
-
+![InvMan-Reports-GroupTotalsByRecord](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/00b97482-b9c1-405a-96eb-a0464bf28f35)
