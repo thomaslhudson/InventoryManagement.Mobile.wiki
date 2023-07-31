@@ -24,7 +24,7 @@ Example: The selected Inventory Record is "Jun / 2023" for this entire example. 
 
 The Settings screen is used to set the URL to the Inventory Management Api. This screen will appear the first time you open the app. The URL in the image below is a watermark. Selecting the Save button will save the URL in the app settings and send a test request to the Api. A message will be displayed if the test request fails.
 
-![InvMan-Settings](E:\Pictures\Personal\InventoryManagement\InvMan-Settings.png)
+![InvMan-Settings](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/88061ab0-4367-4c0a-b14e-1ccc3f209ffe)
 
 
 
