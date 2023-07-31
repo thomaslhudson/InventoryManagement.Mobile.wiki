@@ -126,7 +126,7 @@ There are 3 filters that can be used individually or together to shorten the lis
 
 - By Group
 
-  Each product is assigned to a Group (see GROUP UPDATE LATER). Use the "Show Filters" to display the list of Groups. Selecting a group will immediately update the list to include only products assigned to the selected Group. 
+  Each product is assigned to a Group (see [Groups](https://github.com/thomaslhudson/InventoryManagement.Mobile/wiki/User-Manual-Wiki#groups)). Use the "Show Filters" to display the list of Groups. Selecting a group will immediately update the list to include only products assigned to the selected Group. 
 
 - Active Status
 
@@ -138,7 +138,11 @@ This list can also be filtered by active status to include all products (active 
 
 | No Filters (Default)                                         | With Filter Text ("tequila")                                 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![InvMan-Menu-Products](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-Products.png) | ![InvMan-Menu-Products-Filtered-By-Text](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-Products-Filtered-By-Text.png) |
+| 
+![InvMan-Menu-Products](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/9bc8e98d-dc52-48cf-96fa-6e2539dda76e)
+| 
+![InvMan-Menu-Products-Filtered-By-Text](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/0d339b57-a162-4241-a475-d981a863c243)
+|
 
 | Filter By "Group Name" (Kitchen Wine)                        | Filter By "Group Name" AND "Inactive" Status                 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
