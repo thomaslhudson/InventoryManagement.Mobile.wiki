@@ -112,7 +112,7 @@ This screen provides a list of existing [Inventory Record](https://github.com/th
 
 Select the Add button to create a new Inventory Record. Select a Month. Select a Year. Select the Create button. Currently the label name of an Inventory Record is limited to a month name and a year.
 
-![InvMan-Menu-InventoryRecords-Add](E:\Pictures\Personal\InventoryManagement\InvMan-Menu-InventoryRecords-Add.png)
+![InvMan-Menu-InventoryRecords-Add](https://github.com/thomaslhudson/InventoryManagement.Mobile/assets/35583015/29e0983d-c73d-4c75-b0c3-168a696cde70)
 
 ### Products
 
