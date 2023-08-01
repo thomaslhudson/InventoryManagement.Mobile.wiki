@@ -1,6 +1,6 @@
 # Inventory Management Mobile
 
-I created Inventory Management Mobile in an effort to learn Xamarin and Entity Framework Core. To keep things simple for the customer I only automated the existing process and did not design a new architecture. It is currently limited to Android. Platform dependent code exists in the iOS project but  has not been tested. The app uses the [Inventory Management Api](https://github.com/thomaslhudson/InventoryManagementAPI) ([https://github.com/thomaslhudson/InventoryManagementAPI]) to communicate with the database.
+I created Inventory Management Mobile in an effort to learn Xamarin and Entity Framework Core. To keep things simple for the customer I only automated the existing process and did not design a new architecture. It is currently limited to Android. Platform dependent code exists in the iOS project but  has not been tested. The app uses the [Inventory Management Api](https://github.com/thomaslhudson/InventoryManagementAPI) to communicate with the database.
 
 The app tracks the amount of each beverage in a bar's inventory on a month-to-month basis. The app also provides reporting (custom to the restaurant/bar for which I developed the app).
 
